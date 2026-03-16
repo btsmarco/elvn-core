@@ -1,0 +1,38 @@
+{
+  "name": "elvn-core",
+  "version": "1.0.0",
+  "description": "Minimal AI agent framework for Claude Code — 5 Tolkien-flavored agents for strategy, agent creation, critical thinking, admin, and maintenance",
+  "author": "btsmarco",
+  "license": "MIT",
+  "plugins": [
+    {
+      "name": "elvn-core",
+      "version": "1.0.0",
+      "description": "5-agent AI team: Galadriel (strategy + execution), Atum (create agents), Maat (critical thinking), Sia (admin), Elvn (maintenance)",
+      "homepage": "https://github.com/btsmarco/elvn-core",
+      "install": {
+        "agents": [
+          "agents/galadriel-orchestrator.md",
+          "agents/atum-agent-creator.md",
+          "agents/maat-critic.md",
+          "agents/sia-admin.md",
+          "agents/elvn-evolution.md"
+        ],
+        "commands": [
+          ".claude/commands/galadriel.md",
+          ".claude/commands/atum.md",
+          ".claude/commands/maat.md",
+          ".claude/commands/sia.md",
+          ".claude/commands/elvn.md"
+        ],
+        "rules": [
+          ".claude/rules/git-conventions.md",
+          ".claude/rules/brand-voice.md"
+        ],
+        "rootFiles": [
+          "CLAUDE.md"
+        ]
+      }
+    }
+  ]
+}
